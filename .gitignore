@@ -1,0 +1,30 @@
+# Track C/C++ sources, headers, module interfaces, and repository documentation.
+*
+!*/
+!.gitignore
+!/README.md
+!*.c
+!*.cc
+!*.cpp
+!*.cxx
+!*.C
+!*.h
+!*.hh
+!*.hpp
+!*.hxx
+!*.H
+!*.inc
+!*.inl
+!*.ipp
+!*.tpp
+!*.cppm
+!*.ccm
+!*.cxxm
+!*.ixx
+!*.mpp
+
+# Exclude generated sources and local configuration directories too.
+.vscode/
+build/
+cmake-build-*/
+gcm.cache/

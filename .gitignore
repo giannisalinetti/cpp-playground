@@ -2,7 +2,13 @@
 *
 !*/
 !.gitignore
-!/README.md
+!README.md
+!/AGENTS.md
+!/.clangd
+!/.clang-format
+!/.clang-tidy
+!/.github/workflows/*.yml
+!/.claude/skills/*/SKILL.md
 !*.c
 !*.cc
 !*.cpp

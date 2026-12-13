@@ -14,6 +14,6 @@ Wave::Shape Wave::getShape() const {
 
 Wave::Shape Wave::updateShape() {
     // Placeholder for shape update logic
-    currentShape = getShape() 
+    currentShape = getShape();
     return currentShape;
 }

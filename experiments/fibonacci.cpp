@@ -1,9 +1,9 @@
 #include <iostream>
 #include <vector>
-./
-int sum(const std::vector<int>& v) {
+
+int sum(const std::vector<int>& v) {  // const reference: no copy of the vector
     int sum = 0;
-    for (const int i : v) {  // const reference to avoid copying the vector
+    for (const int i : v) {  // each int is copied, which is cheap
         sum += i;
     }
     return sum;

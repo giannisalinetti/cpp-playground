@@ -32,7 +32,21 @@ Follow the first chapter's lesson checklists to track your learning. The optiona
 course-wide runner lists all chapters as GUIDED; running an example does not
 complete its exercise. Optional practice is selected explicitly with `--practice`.
 See the [course guide](course/README.md)
-for compiler selection, sanitizers, and reference solutions. Existing standalone
-examples remain available for experimentation.
+for compiler selection, sanitizers, and reference solutions.
+
+## Experiments
+
+Free-form programs written outside the course live in [experiments](experiments/README.md),
+with optional C++23 material kept separately in `experiments/cpp23/`.
+
+## Tooling
+
+- `.clangd` gives editors the same `-std=c++20 -Wall -Wextra` flags as the course scripts.
+- `.clang-format` formats new code; `.clang-tidy` flags bugs and non-idiomatic modern C++
+  (`clang-tidy FILE.cpp -- -std=c++20`).
+- GitHub Actions checks every push with clang++ and g++: course examples (also under
+  sanitizers), reference solutions, and experiments.
+- With Claude Code, `/review-exercise CHAPTER LESSON` reviews a lesson exercise as a tutor,
+  giving hints without writing the solution (see `AGENTS.md`).
 
 Compiled binaries and build artifacts are excluded from version control to keep the repository focused on source code.

@@ -1,0 +1,9 @@
+# Editor diagnostics (clangd) use the same flags as the course scripts.
+CompileFlags:
+  Add: [-std=c++20, -Wall, -Wextra, -pthread]
+---
+# Optional C++23 experiments.
+If:
+  PathMatch: experiments/cpp23/.*
+CompileFlags:
+  Add: [-std=c++23]

@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        cxx: [clang++, g++]
+    env:
+      CXX: ${{ matrix.cxx }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compiler version
+        run: $CXX --version
+
+      - name: Course examples match documented output
+        run: bash course/run.sh --examples
+
+      - name: Course examples under AddressSanitizer/UBSan
+        run: SANITIZE=1 bash course/run.sh --examples
+
+      - name: Reference solutions pass practice tests
+        run: bash course/run.sh --solutions
+
+      - name: Experiments build without warnings (C++20)
+        run: |
+          set -e
+          out=$(mktemp -d)
+          for f in experiments/*.cpp; do
+            echo "Building $f"
+            $CXX -std=c++20 -Wall -Wextra -Werror "$f" -o "$out/demo"
+          done
+          $CXX -std=c++20 -Wall -Wextra -Werror \
+            experiments/modularity/analyzer.cpp experiments/modularity/wave.cpp -o "$out/demo"
+
+      - name: Module experiment builds (clang only)
+        if: matrix.cxx == 'clang++'
+        run: |
+          set -e
+          out=$(mktemp -d)
+          clang++ -std=c++20 --precompile experiments/modules/chorus.cppm -o "$out/Chorus.pcm"
+          clang++ -std=c++20 -Wall -Wextra -Werror -fmodule-file=Chorus="$out/Chorus.pcm" \
+            experiments/modules/effect.cpp "$out/Chorus.pcm" -o "$out/demo"
+          "$out/demo"

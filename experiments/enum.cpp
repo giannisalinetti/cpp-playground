@@ -16,7 +16,8 @@ Color& operator++(Color& c) {
             return c = Color::BLUE;
         case Color::BLUE:
             return c = Color::RED;
-    }   
+    }
+    return c;  // unreachable for valid values, but a Color can hold any int value of its underlying type
 }
 
 int main() {

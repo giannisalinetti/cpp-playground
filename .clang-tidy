@@ -1,0 +1,22 @@
+# Static analysis tuned for learning: flags bugs and non-idiomatic modern C++,
+# with the noisiest style-only checks turned off. Run on one file with:
+#   clang-tidy FILE.cpp -- -std=c++20
+Checks: >
+  -*,
+  bugprone-*,
+  -bugprone-easily-swappable-parameters,
+  cppcoreguidelines-*,
+  -cppcoreguidelines-avoid-magic-numbers,
+  -cppcoreguidelines-pro-type-vararg,
+  modernize-*,
+  -modernize-use-trailing-return-type,
+  -modernize-use-nodiscard,
+  performance-*,
+  -performance-enum-size,
+  readability-*,
+  -readability-magic-numbers,
+  -readability-identifier-length,
+  -readability-braces-around-statements,
+  -readability-uppercase-literal-suffix
+HeaderFilterRegex: '.*'
+FormatStyle: file

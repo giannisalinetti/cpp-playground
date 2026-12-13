@@ -71,8 +71,8 @@ square(-4) is 16; double_area results are 0, 6, and 10. All correct assertions r
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Each independent case can be another assert statement.
 

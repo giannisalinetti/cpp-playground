@@ -71,8 +71,8 @@ Read a double temperature and print its value only if extraction succeeds; other
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use the same conditional extraction with a double variable.
 

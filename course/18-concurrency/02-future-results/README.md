@@ -66,8 +66,8 @@ The total is 30 on repeated runs. The order in which the tasks finish must not a
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Keep two future variables and call get on each once.
 

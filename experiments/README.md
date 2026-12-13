@@ -4,6 +4,19 @@ Free-form programs written while learning, outside the structured
 [course](../course/README.md). Commands below run from this folder, and the
 programs build without warnings using `-Wall -Wextra`.
 
+## Build everything with CMake
+
+From the repository root (needs CMake 3.28+; Ninja is required for the module example):
+
+```sh
+cmake -S . -B build -G Ninja      # add -DPLAYGROUND_CPP23=ON, -DPLAYGROUND_SANITIZE=ON or -DPLAYGROUND_WERROR=ON
+cmake --build build
+./build/experiments/fibonacci     # each program is named after its source file
+```
+
+The build also writes `build/compile_commands.json`, which clangd picks up
+automatically. The sections below show how to build each program by hand.
+
 ## Single-file programs (C++20)
 
 | File | Topic |

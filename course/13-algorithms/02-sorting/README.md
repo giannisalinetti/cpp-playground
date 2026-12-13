@@ -72,8 +72,8 @@ Put this process in a function taking a `vector<int>` by value and returning the
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 The by-value parameter supplies a local copy to modify.
 

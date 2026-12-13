@@ -66,8 +66,8 @@ The example compiles under the course's C++20 mode. Your note should link each f
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 The lesson directories for utilities, concepts, ranges, and concurrency contain the examples.
 

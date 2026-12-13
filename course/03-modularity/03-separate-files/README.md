@@ -91,8 +91,8 @@ For width 3 and height 4, area is 12 and perimeter is 14. For 0 and 4, they are 
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Match the declaration and definition exactly, including the namespace and parameter types.
 

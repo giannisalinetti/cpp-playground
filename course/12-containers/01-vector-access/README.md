@@ -68,8 +68,8 @@ For 10,20,30,40, iteration preserves that order and count is 4. at(4) throws; at
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Include `<stdexcept>` for the exception type and reuse chapter 4's handler.
 

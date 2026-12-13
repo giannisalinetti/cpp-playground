@@ -72,8 +72,8 @@ The three values produce lines 2, 4, 6, 12. The empty vector produces just a tot
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Print value inside the loop and total after it. Keep total initialized to zero.
 

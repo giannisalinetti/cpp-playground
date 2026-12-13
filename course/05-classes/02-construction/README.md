@@ -76,8 +76,8 @@ Starting at 2.5, setting 4 gives 4; attempting -1 throws and must leave the valu
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Check the argument first, then assign the member. Use the exception pattern from chapter 4.
 

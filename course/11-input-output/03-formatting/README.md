@@ -66,8 +66,8 @@ The lines should be 2.000 and 2.125. Switching precision to two gives 2.00 and a
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Apply the formatting once before printing both numbers.
 

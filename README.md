@@ -41,6 +41,8 @@ with optional C++23 material kept separately in `experiments/cpp23/`.
 
 ## Tooling
 
+- `CMakeLists.txt` builds the experiments (`cmake -S . -B build -G Ninja && cmake --build build`);
+  the course keeps its own scripts.
 - `.clangd` gives editors the same `-std=c++20 -Wall -Wextra` flags as the course scripts.
 - `.clang-format` formats new code; `.clang-tidy` flags bugs and non-idiomatic modern C++
   (`clang-tidy FILE.cpp -- -std=c++20`).

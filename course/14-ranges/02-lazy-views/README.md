@@ -71,8 +71,8 @@ Build a view selecting even values, then doubling them. Use small values between
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use value % 2 == 0 in filter and value * 2 in transform.
 

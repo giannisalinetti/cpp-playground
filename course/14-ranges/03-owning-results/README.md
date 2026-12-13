@@ -73,8 +73,8 @@ Return an owning vector of squared positive values by adding transform to the pi
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Materialize the pipeline with the same push_back loop; C++23 ranges::to is not needed.
 

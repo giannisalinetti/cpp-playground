@@ -68,8 +68,8 @@ For 2.5 and 4.0, print 2.5 then 4. For equal prices 3.0 and 3.0, print 3 twice.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use double variables for both arguments so the template sees consistent types.
 

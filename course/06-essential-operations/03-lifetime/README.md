@@ -79,8 +79,8 @@ If A is constructed before B, cleanup prints B before A. Both finish before Afte
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Store a std::string member and initialize it in the constructor; destructors can print that member.
 

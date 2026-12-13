@@ -74,8 +74,8 @@ alpha 12 and beta -3 are valid; alpha, alpha x, alpha 12x, and alpha 12 extra ar
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Include `<string>`, declare std::string line, then call getline before constructing the string stream.
 

@@ -71,8 +71,8 @@ Rebuild once for each initial value and check Stop, Wait, and Go respectively.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use an if / else if / else chain from chapter 1.
 

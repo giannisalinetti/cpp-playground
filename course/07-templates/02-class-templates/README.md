@@ -76,8 +76,8 @@ Setting the int box to 8 returns 8 through value(); setting the double box to 3.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Assign the incoming parameter to the private member.
 

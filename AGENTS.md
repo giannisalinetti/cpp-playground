@@ -35,6 +35,7 @@ Run from the repository root (compiler defaults to clang++, override with `CXX`)
 - Check reference solutions pass the practice tests: `bash course/run.sh --solutions`
 - My practice progress: `bash course/run.sh --practice` (UNFINISHED is normal).
 - Add `SANITIZE=1` to any of the above for AddressSanitizer/UBSan.
+- All experiments: `cmake -S . -B build -G Ninja && cmake --build build`
 - Single experiment: `clang++ -std=c++20 -Wall -Wextra FILE.cpp -o demo && ./demo`
   (see `experiments/README.md` for modules and C++23 commands).
 - Static analysis: `clang-tidy FILE.cpp -- -std=c++20`

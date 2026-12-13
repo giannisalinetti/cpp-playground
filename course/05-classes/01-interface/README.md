@@ -74,8 +74,8 @@ After two increments the count is 2; after reset it is 0; after one more increme
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 The reset body can assign value_ = 0.
 

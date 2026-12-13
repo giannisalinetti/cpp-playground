@@ -69,8 +69,8 @@ Starting with two values, the original remains size 2 and the copy becomes size 
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Combine the struct syntax from chapter 2 with the vector operations here.
 

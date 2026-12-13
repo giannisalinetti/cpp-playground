@@ -71,8 +71,8 @@ For source {1,2,3}, the destination prints 1,2,3; the reused source prints only 
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use a range-based loop for each vector after the move and refill.
 

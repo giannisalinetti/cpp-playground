@@ -69,8 +69,8 @@ For {2,4,6}, find 4; for {1,2}, report Missing; empty input also reports Missing
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 find_if takes the same iterator pair and a predicate such as `[](int value)` { return value > 3; }.
 

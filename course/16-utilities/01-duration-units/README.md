@@ -68,8 +68,8 @@ Write whole_seconds(milliseconds) returning seconds using duration_cast. Print r
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use the fully qualified types from the example in the function's declaration.
 

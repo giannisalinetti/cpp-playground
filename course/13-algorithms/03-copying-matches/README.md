@@ -72,8 +72,8 @@ For {3,1,3,2} and threshold 2, the result is {3,3,2}. Threshold 4 gives an empty
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use [threshold] as the capture list, as in chapter 7.
 

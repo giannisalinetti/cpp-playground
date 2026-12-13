@@ -69,8 +69,8 @@ The result is 15 on repeated runs. A loop ending at 0 yields 0 if the worker ini
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Accumulate locally inside the lambda, then assign result once; retain the lifetime boundary.
 

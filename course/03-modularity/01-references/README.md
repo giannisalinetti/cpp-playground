@@ -72,8 +72,8 @@ For {-1, 0, 2, 3}, return 2. For {}, return 0. For {-2}, return 0.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use an int counter initialized to zero and an if inside the range loop.
 

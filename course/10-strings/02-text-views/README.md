@@ -70,8 +70,8 @@ Print name then Ada. For name=Lin, print name then Lin using the same offsets.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 The equals sign is at index 4, so the value begins at index 5.
 

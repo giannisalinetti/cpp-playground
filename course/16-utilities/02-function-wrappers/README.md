@@ -69,8 +69,8 @@ For 3, results are 9 then -3. For 0, both give 0.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Keep the signature int(int) and replace only the lambda body.
 

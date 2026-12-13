@@ -69,8 +69,8 @@ The sum has real part 4, imaginary part 0, and magnitude 4. Adding (0,0) leaves 
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use operator+ and reuse the inspection methods from the example.
 

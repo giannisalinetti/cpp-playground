@@ -71,8 +71,8 @@ For 7,2,7, count is 2 and contains(7) is true. For an empty vector, count is 0 a
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Insert each ID from the input loop into the set.
 

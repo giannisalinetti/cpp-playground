@@ -68,8 +68,8 @@ Ada produces 3 and 3; an empty name produces 0 and 0. The std::string continues 
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 The pointer only observes storage managed by the string; it was not created by your own allocation.
 

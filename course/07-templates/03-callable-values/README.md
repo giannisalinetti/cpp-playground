@@ -67,8 +67,8 @@ With threshold 3, arguments 2,3,4 produce 0,1,1. Changing the original threshold
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Put threshold between the square brackets and use >= in the body.
 

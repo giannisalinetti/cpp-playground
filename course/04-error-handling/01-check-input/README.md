@@ -73,8 +73,8 @@ Write valid_rectangle(width, height) that returns true only when both dimensions
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Return width > 0.0 && height > 0.0.
 

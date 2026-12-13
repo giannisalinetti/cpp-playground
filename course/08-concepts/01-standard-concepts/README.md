@@ -71,8 +71,8 @@ Arguments 3,-3,4,0 produce 1,1,0,0. A double argument should fail to compile.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Negative odd numbers can have remainder -1, so do not require a remainder of exactly 1.
 

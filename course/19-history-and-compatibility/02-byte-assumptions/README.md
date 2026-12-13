@@ -71,8 +71,8 @@ Put the decoding operation in a function taking a const reference to the two-byt
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Return the unsigned expression unchanged from your function.
 

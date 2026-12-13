@@ -70,8 +70,8 @@ A stored 2.5 prints 2.5; a stored string Missing prints Missing.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Assign the lambda to an auto variable and pass that variable to visit twice.
 

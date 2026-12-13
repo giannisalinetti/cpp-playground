@@ -70,8 +70,8 @@ Write ordered_pair(int a, int b) that returns the smaller value first and the la
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use an if statement and return either {a,b} or {b,a}.
 

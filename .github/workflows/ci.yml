@@ -28,18 +28,15 @@ jobs:
       - name: Reference solutions pass practice tests
         run: bash course/run.sh --solutions
 
-      - name: Experiments build without warnings (C++20)
-        run: |
-          set -e
-          out=$(mktemp -d)
-          for f in experiments/*.cpp; do
-            echo "Building $f"
-            $CXX -std=c++20 -Wall -Wextra -Werror "$f" -o "$out/demo"
-          done
-          $CXX -std=c++20 -Wall -Wextra -Werror \
-            experiments/modularity/analyzer.cpp experiments/modularity/wave.cpp -o "$out/demo"
+      - name: Install Ninja
+        run: sudo apt-get update && sudo apt-get install -y ninja-build
 
-      - name: Module experiment builds (clang only)
+      - name: Experiments build without warnings (CMake)
+        run: |
+          cmake -S . -B build -G Ninja -DPLAYGROUND_WERROR=ON
+          cmake --build build
+
+      - name: Module experiment builds (clang only, by hand)
         if: matrix.cxx == 'clang++'
         run: |
           set -e

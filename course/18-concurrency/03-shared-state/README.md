@@ -78,8 +78,8 @@ The result must be 300 on repeated runs. Changing the iteration count to 10 yiel
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Create the third jthread in the same inner scope; all three share the mutex.
 

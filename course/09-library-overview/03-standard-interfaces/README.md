@@ -70,8 +70,8 @@ For 2,4,6, print first 2 and last 6. After clear(), empty() prints 1.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 The final valid index is size() - 1 only when the vector is nonempty.
 

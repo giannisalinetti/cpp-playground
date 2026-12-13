@@ -72,8 +72,8 @@ The range-validity flag should be true. Do not require a particular sequence or 
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Change the distribution endpoints and loop count, then update the property check.
 

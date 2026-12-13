@@ -70,8 +70,8 @@ distance::to_meters(250) returns 2.5; time_units::to_minutes(90) returns 1.5; ze
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Create a second namespace block and divide by 60.0.
 

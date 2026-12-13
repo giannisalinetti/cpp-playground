@@ -72,8 +72,8 @@ The program still prints 6. Removing ! from the Token check should cause a compi
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 static_assert checks a compile-time expression and needs no runtime test call.
 

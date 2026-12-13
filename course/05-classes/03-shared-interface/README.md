@@ -80,8 +80,8 @@ A side-3 Square prints 9; a 3-by-4 Rectangle prints 12 through the same print_ar
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Follow Square's constructor and override, changing only the members and calculation.
 

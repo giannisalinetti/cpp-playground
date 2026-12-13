@@ -71,8 +71,8 @@ larger(2,5) returns 5; larger(4.5,1.5) returns 4.5; equal inputs return that val
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Both parameters and the result use T. A simple if can return a; the other path returns b.
 

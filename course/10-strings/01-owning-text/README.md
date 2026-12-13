@@ -68,8 +68,8 @@ With Ada, the message is Welcome, Ada! and its size is 13. With an empty name, W
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Start with a std::string prefix, then append the name and punctuation.
 

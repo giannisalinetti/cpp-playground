@@ -73,8 +73,8 @@ Small inputs 3 and 4L return 6 and 8. bool and double calls are rejected.
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Reuse the concept in the template parameter list; no runtime if is needed.
 

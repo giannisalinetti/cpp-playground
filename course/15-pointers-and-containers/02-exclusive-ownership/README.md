@@ -69,8 +69,8 @@ The original remains 7 and the independent copy becomes 10. Both objects clean u
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Use `std::make_unique<int>`(*next) rather than copying the owning pointer.
 

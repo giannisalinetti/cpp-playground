@@ -71,8 +71,8 @@ For red,blue,red, the counts are red=2 and blue=1, with size 2. An empty word li
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Loop over the words and increment counts[word].
 

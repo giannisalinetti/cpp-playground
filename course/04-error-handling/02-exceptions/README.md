@@ -74,8 +74,8 @@ Write checked_area(width, height) that throws std::invalid_argument if either di
 Change the values in your source and rebuild unless the task reads input.
 Check each case separately. A successful build alone does not verify the result.
 
-`<details>`
-`<summary>`Hint — open if needed</summary>
+<details>
+<summary>Hint — open if needed</summary>
 
 Check both arguments before multiplying and reuse the try/catch structure.
 
